@@ -1,0 +1,1 @@
+export const API_HOST = 'http://46.36.220.241:7000'

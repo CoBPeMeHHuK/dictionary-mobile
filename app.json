@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Dictionary",
+    "slug": "dictionary",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon-production.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon-production.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cobpemehhuk.dictionary"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-production.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.cobpemehhuk.dictionary"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": ""
+  }
+}
